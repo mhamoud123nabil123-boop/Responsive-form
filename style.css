@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: silver;
+}
+
+form{
+    width: 80%;
+    background-color: gold;
+    padding: 5px;
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+input{
+    flex-basis: 200px;
+    padding: 10px;
+    background-color: goldenrod;
+    border: none;
+    outline: none;
+    color: white;
+    flex-grow: 1;
+
+}
+
+button{
+    flex-basis: 30px;
+    border: none;
+    outline: none;
+    flex-grow: 1;
+    padding: 10px;
+    background-color: blanchedalmond;
+}
